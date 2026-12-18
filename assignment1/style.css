@@ -1,0 +1,174 @@
+/* 1. Setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #eef2f6;
+    color: #222222;
+    margin: 0;
+    padding: 20px 16px;
+}
+
+h1, h2, h3 {
+    color: #1e3a5f;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+
+header {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+header p {
+    margin: 0 0 18px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #2f5585;
+}
+
+main {
+    max-width: 720px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d5dce4;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+}
+
+.card:hover {
+    border-color: #9ab0c7;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.interests-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.interest-box {
+    flex: 1 1 250px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1e3a5f;
+    color: #ffffff;
+}
+
+.form-field {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #b8c4d0;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    margin-top: 4px;
+}
+
+.form-field:focus {
+    outline: none;
+    border-color: #1e3a5f;
+    background-color: #f4f8fc;
+}
+
+fieldset {
+    border: 1px solid #b8c4d0;
+    border-radius: 4px;
+    padding: 10px 12px;
+    margin: 14px 0;
+}
+
+fieldset label {
+    margin-right: 12px;
+}
+
+.send-btn {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.send-btn:hover {
+    background-color: #2f5585;
+}
+
+/* Footer */
+footer {
+    max-width: 720px;
+    margin: 0 auto 24px auto;
+    background-color: #dbe4f0;
+    text-align: center;
+    padding: 14px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: #1e3a5f;
+}
